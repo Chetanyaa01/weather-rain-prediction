@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Rain Prediction System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌧️ Weather Rain Prediction System</h1>
+            <p>Advanced ML-based rain prediction using multiple algorithms</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Input Section -->
+            <div class="input-section">
+                <h2>Weather Parameters</h2>
+                <div class="input-grid">
+                    <div class="input-group">
+                        <label>🌡️ Temperature (°C)</label>
+                        <input type="number" id="temperature" step="0.1" value="25.0">
+                    </div>
+                    <div class="input-group">
+                        <label>💧 Humidity (%)</label>
+                        <input type="number" id="humidity" step="0.1" value="65.0">
+                    </div>
+                    <div class="input-group">
+                        <label>📊 Pressure (hPa)</label>
+                        <input type="number" id="pressure" step="0.1" value="1013.0">
+                    </div>
+                    <div class="input-group">
+                        <label>💨 Wind Speed (km/h)</label>
+                        <input type="number" id="wind_speed" step="0.1" value="10.0">
+                    </div>
+                    <div class="input-group">
+                        <label>☁️ Cloud Cover (%)</label>
+                        <input type="number" id="cloud_cover" step="0.1" value="50.0">
+                    </div>
+                    <div class="input-group">
+                        <label>👁️ Visibility (km)</label>
+                        <input type="number" id="visibility" step="0.1" value="10.0">
+                    </div>
+                    <div class="input-group">
+                        <label>💧 Dew Point (°C)</label>
+                        <input type="number" id="dew_point" step="0.1" value="10.0">
+                    </div>
+                    <div class="input-group">
+                        <label>🌧️ Precipitation (mm)</label>
+                        <input type="number" id="precipitation" step="0.1" value="0.0">
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn-primary" onclick="predictSingle()">🔮 Predict with Best Model</button>
+                    <button class="btn-secondary" onclick="predictAllModels()">📊 Predict with All Models</button>
+                    <button class="btn-test" onclick="testWithRandomData()">🎲 Test with Random Data</button>
+                    <button class="btn-clear" onclick="clearResults()">🗑️ Clear Results</button>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section">
+                <h2>Prediction Results</h2>
+                <div id="results-container">
+                    <div class="placeholder">
+                        <p>Enter weather parameters and click a prediction button</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Model Information Section -->
+            <div class="model-info-section">
+                <h2>📈 Model Performance</h2>
+                <div id="model-stats">
+                    <button class="btn-load-models" onclick="loadModelStats()">Load Model Statistics</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
